@@ -11,5 +11,9 @@
     "@parcel/transformer-elm": "^2.16.1",
     "elm": "^0.19.1-6",
     "parcel": "^2.14.0"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "tailwindcss": "^4.1.17"
   }
 }
